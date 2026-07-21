@@ -1,3 +1,5 @@
-Nombre: Dylan Allende
-Curso: 4°G
-Especialidad:Programacion
+dylan
+4G
+programacion
+futbol
+MYSQL
